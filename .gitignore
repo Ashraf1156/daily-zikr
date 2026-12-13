@@ -1,0 +1,8 @@
+# Build output
+/target/
+*.exe
+*.pdb
+
+# Local data and temp files
+*.json.tmp
+*.broken.json
