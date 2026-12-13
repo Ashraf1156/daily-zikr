@@ -45,6 +45,10 @@ cargo test
 - Arabic is shaped in the app so letters join correctly, since the UI library does not do this itself. Only the display is changed; your saved text is stored exactly as pasted.
 - The backtick only counts while this window is focused, so it does not take over the key in other apps.
 
+## Free and open source
+
+Zikr Counter is free for everyone to use, copy, change and share. There are no ads, no accounts, and no fees.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
